@@ -1,19 +1,31 @@
-msg = "w我学会运行Python了"
-print(msg)
+# 知识点1：字符串变量 + 打印输出
+msg = "我学会运行Python了"  # 定义一个字符串变量，存一段文字
+print(msg)                  # 把变量里的内容打印到控制台
 
-score = 75
-if score >=60:
-    print("及格")
-else:print("不及格")
+# 知识点2：if-else 条件判断
+score = 75                  # 定义分数变量，赋值 75
+if score >=60:              # 判断：分数大于等于60吗？
+    print("及格")           # 满足条件 → 输出“及格”
+else:print("不及格")        # 不满足条件 → 输出“不及格”
 
-# for循环
-nums = [1, 2, 3]
-for i in range(3):
-    print(i * 2)
-    for j in nums:
-        print(j)
-nums.append(4)
-print(nums)
-print(nums[0])
-nums[1]=5
-print(nums)
+# 知识点3：for 嵌套循环 + 列表遍历
+nums = [1, 2, 3]            # 定义列表 nums，里面放 3 个数字
+for i in range(3):          # 外层循环：i 依次取 0、1、2，一共跑 3 轮
+    print(i * 2)            # 每轮外层循环，先打印 i×2 的结果
+    for j in nums:          # 内层循环：挨个取出列表里的元素给 j
+        print(j)            # 打印当前取出的元素 j
+
+# 知识点4：列表操作 —— 末尾添加元素
+nums.append(4)              # 在列表最后面，新增一个元素 4
+print(nums)                 # 打印添加后的完整列表
+
+# 知识点5：列表操作 —— 按索引取元素
+print(nums[0])              # 取出列表第1个元素（索引从0开始）并打印
+
+# 知识点6：列表操作 —— 修改指定位置元素
+nums[1]=5                   # 把列表第2个元素（索引1）改成 5
+print(nums)                 # 打印修改后的列表
+
+# 知识点7：列表操作 —— 删除指定位置元素
+del nums[2]                 # 删除列表第3个元素（索引2）
+print(nums)                 # 打印删除后的列表
