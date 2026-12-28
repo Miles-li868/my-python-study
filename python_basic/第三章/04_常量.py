@@ -1,0 +1,10 @@
+from zlib import MAX_WBITS
+
+ADULT_AGE = 18#成人年龄
+MONTHS_IN_YEAR = 12#一年有多少个月
+MAX_USERS = 1000#最大在线人数
+PASSING_SCORE = 60#及格分数线
+MAX_USERS = 1200
+
+print(ADULT_AGE, MONTHS_IN_YEAR, MAX_USERS, PASSING_SCORE)
+
