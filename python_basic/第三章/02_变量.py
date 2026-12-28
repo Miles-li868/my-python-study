@@ -1,6 +1,6 @@
 name = '张三'
 age = 18
-weight = 59
+weight = 65.2
 weight = 58
 
 print('张三的体重是', weight)
