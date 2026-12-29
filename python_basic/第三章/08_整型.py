@@ -10,5 +10,5 @@ graduates = 12_000_000
 print(salary, house_price, graduates)
 
 # python中整数的上限值，取决于执行代码的计算机的内存和处理能力。
-a = 9 ** 999
-print(a)
+a = 9 ** 9999
+b = a + 100
