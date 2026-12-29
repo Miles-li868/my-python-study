@@ -1,2 +1,1 @@
-result = type('张三')
-print(result)
+print(type('张三'))
