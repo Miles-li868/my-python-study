@@ -7,5 +7,5 @@ age = 12
 info1 = '我叫' + name + '，我是' + gender + '生'
 
 # 写法二：使用占位符
-info2 = '我叫%s，我是%s生，我的体重是%f，年龄是%i'%(name,gender,weight,age)
+info2 = '我叫%s，我是%s生，我的体重是%s，年龄是%s'%(name,gender,weight,age)
 print(info2)
