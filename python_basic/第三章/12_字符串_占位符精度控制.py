@@ -1,7 +1,7 @@
 name = '张三'
 gender = '男'
-weight = 65.45
+weight = 65.55
 age = 12
 
-info = '我叫%-4.1s，性别%3.2s，体重是%s，年龄是%s' % (name, gender, weight, age)
+info = '我叫%-4.1s，性别%3.2s，体重是%-9.3f，年龄是%6.4d' % (name, gender, weight, age)
 print(info)
